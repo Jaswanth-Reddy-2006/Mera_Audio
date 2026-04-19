@@ -1,0 +1,11 @@
+{
+  "customVoices": [
+    {
+      "voiceId": "custom_3abc276b-5566-4294-a04d-a8bc80abf9a4",
+      "voiceName": "Jaswanth",
+      "audioFile": "voice_a0220d6d-d65f-4dcf-895d-b2a24b961031.wav",
+      "createdAt": "2026-04-19T15:12:08.201Z",
+      "duration": 0
+    }
+  ]
+}
